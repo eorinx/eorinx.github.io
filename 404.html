@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eorinx Studio</title>
+
+  <script>
+    (function () {
+      var NEW_HOST = 'eorinx.site.je';
+      var host = location.hostname.toLowerCase();
+      if (host === NEW_HOST) return;
+
+      // Keep the full path + query + hash: /discordbotmc/support?x=1#top
+      var dest = 'https://' + NEW_HOST + location.pathname + location.search + location.hash;
+      location.replace(dest);
+    })();
+  </script>
+
+  <style>
+    html, body { margin: 0; background: #0a0a0a; }
+  </style>
+</head>
+<body>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://eorinx.site.je/">
+  </noscript>
+</body>
+</html>
